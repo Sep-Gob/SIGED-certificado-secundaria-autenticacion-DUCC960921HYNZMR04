@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-DUCC960921HYNZMR04
+DUCC960921HYNZMR04
